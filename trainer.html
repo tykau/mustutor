@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Музыкальные интервалы — Тренировка</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="nav-logo">🎵 Интервалы</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Обучение</a></li>
+        <li><a href="trainer.html" class="active">Тренировка</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>🎯 Тренировка слуха</h1>
+      <p>Нажмите «Сыграть», послушайте интервал и выберите правильный ответ.</p>
+    </div>
+
+    <div class="trainer-section">
+      <div class="trainer-score">
+        <div class="trainer-score-item">
+          <div class="trainer-score-value" id="scoreCorrect">0</div>
+          <div class="trainer-score-label">Верно</div>
+        </div>
+        <div class="trainer-score-item">
+          <div class="trainer-score-value" id="scoreTotal">0</div>
+          <div class="trainer-score-label">Всего</div>
+        </div>
+        <div class="trainer-score-item">
+          <div class="trainer-score-percent" id="scorePercent">0%</div>
+          <div class="trainer-score-label">Точность</div>
+        </div>
+      </div>
+
+      <div class="trainer-play-area">
+        <button class="btn-play" id="playBtn"><span class="icon">▶</span> Сыграть</button>
+      </div>
+
+      <div class="trainer-info" id="trainerInfo"></div>
+
+      <div class="options-grid" id="optionsContainer"></div>
+
+      <div class="feedback" id="feedback"></div>
+
+      <button class="btn-next" id="nextBtn" style="display:none">Следующий →</button>
+
+      <details class="trainer-settings">
+        <summary>Настройки</summary>
+        <div class="settings-group">
+          <label>
+            Сложность:
+            <select id="difficulty">
+              <option value="easy">Лёгкая (только консонансы)</option>
+              <option value="medium" selected>Средняя (все, кроме тритона)</option>
+              <option value="hard">Сложная (все интервалы)</option>
+            </select>
+          </label>
+          <label>
+            Режим:
+            <select id="mode">
+              <option value="melodic">Мелодически (вверх)</option>
+              <option value="descending">Мелодически (вниз)</option>
+              <option value="harmonic">Гармонически (одновременно)</option>
+            </select>
+          </label>
+        </div>
+      </details>
+    </div>
+  </main>
+
+  <footer style="text-align:center;padding:24px 20px;color:var(--text-muted);font-size:0.85rem;border-top:1px solid var(--border);margin-top:20px">
+    Создано Габдулгаевой Эвелиной, группа 10.2-404
+  </footer>
+
+  <script src="js/intervals.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/trainer.js"></script>
+</body>
+</html>
